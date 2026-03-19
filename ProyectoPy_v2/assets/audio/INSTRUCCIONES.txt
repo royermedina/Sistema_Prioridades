@@ -1,0 +1,36 @@
+INSTRUCCIONES PARA AGREGAR MÚSICA
+===================================
+
+Coloca aquí archivos de audio en formato WAV con estos nombres exactos:
+
+  concierto_1.wav  ->  Canción de Bad Bunny
+  concierto_2.wav  ->  Canción de Karol G
+  concierto_3.wav  ->  Canción de Maluma
+  concierto_4.wav  ->  Canción de J Balvin
+
+IMPORTANTE: Solo formato WAV (no MP3). 
+Puedes convertir MP3 a WAV gratis en: https://cloudconvert.com/mp3-to-wav
+
+El sistema lo detecta automáticamente y lo reproduce en loop.
+
+INSTRUCCIONES PARA AGREGAR IMÁGENES
+=====================================
+
+Coloca imágenes en assets/images/ con estos nombres:
+
+  concierto_1.jpg  ->  Foto de Bad Bunny
+  concierto_2.jpg  ->  Foto de Karol G
+  concierto_3.jpg  ->  Foto de Maluma
+  concierto_4.jpg  ->  Foto de J Balvin
+
+Formatos soportados: jpg, jpeg, png, webp
+Tamaño recomendado: 600x160 px (se ajusta automáticamente)
+
+DEPENDENCIAS REQUERIDAS
+========================
+
+Solo necesitas instalar Pillow (para las imágenes):
+
+  python -m pip install pillow
+
+Si no instalas Pillow, el programa igual corre pero sin mostrar imágenes.
